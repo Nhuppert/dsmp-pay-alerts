@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpayalerts",
+  "version": "${version}",
+  "name": "Donut Pay Alerts",
+  "description": "Tiered on-screen alerts when someone pays you on Donut SMP.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.donutpayalerts.DonutPayAlertsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.170.0"
+  }
+}
